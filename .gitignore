@@ -1,6 +1,6 @@
 # ==============================================================================
 # Multi-Language .gitignore for Architecture Book Repo
-# Covers: C# (.NET), Java (Maven), Python, JavaScript (Node.js)
+# Covers: C# (.NET), Java (Maven), Python, JavaScript and TypeScript (Node.js)
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -76,7 +76,7 @@ htmlcov/
 .tox/
 
 # ------------------------------------------------------------------------------
-# JavaScript / Node.js
+# JavaScript and TypeScript / Node.js
 # ------------------------------------------------------------------------------
 # Dependencies
 node_modules/
@@ -93,6 +93,10 @@ pnpm-debug.log*
 
 # Build output
 dist/
+*.tsbuildinfo
+
+# Chapter 10 local payment queue
+.node-persist/
 
 # Environment Variables (Keep these out of version control!)
 .env
@@ -101,8 +105,11 @@ dist/
 .env.test.local
 .env.production.local
 
-#local db
+# Local SQLite databases and recovery files
 *.db
+*.db-journal
+*.db-shm
+*.db-wal
 
 # ------------------------------------------------------------------------------
 # Local reference docs (not committed)

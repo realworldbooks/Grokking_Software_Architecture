@@ -1,0 +1,18 @@
+{
+  "name": "grokking-architecture-chapter02-ts",
+  "version": "1.0.0",
+  "description": "TypeScript examples for Grokking Software Architecture Chapter 02",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/menu.js"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

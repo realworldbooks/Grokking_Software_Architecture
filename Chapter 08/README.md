@@ -48,6 +48,19 @@ npm start
 ```
 (Note: The db:setup command runs prisma db push behind the scenes to build your local SQLite file).
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm run db:setup
+npm start
+```
+
+Run `npm run db:setup` after installation to create the SQLite database and generate Prisma Client. Menu option 7 resets the local demo users before comparing raw SQL with the ORM.
+
 ### 4. Python
 - **Prerequisites:** Python 3.12. (Note: Python 3.13 introduces typing changes that may break older versions of SQLAlchemy).
 - **ORM Used:** SQLAlchemy (SQLite).

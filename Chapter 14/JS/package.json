@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node menu.js",
-    "test": "node --test section_14_6_instrumentation_logging/tests/*.js"
+    "test": "node --test section_14_6_instrumentation_logging/tests/orderLambdaStubTests.js section_14_6_instrumentation_logging/tests/orderMockTests.js section_14_6_instrumentation_logging/tests/orderTelemetryQualityGateTests.js"
   },
   "dependencies": {}
 }

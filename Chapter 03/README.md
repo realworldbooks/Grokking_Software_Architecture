@@ -49,6 +49,18 @@ npm install
 npm start
 ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+In the SOLID examples, compare the contracts in `after/` with the dependencies in `before/`. The before examples deliberately preserve the design problems from the book.
+
 4. Python
 - Prerequisites: Python 3.10+.
 - Navigate to the Chapter03/Python/ directory.

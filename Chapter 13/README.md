@@ -14,7 +14,7 @@ These examples demonstrate the **Architecture Governance** concept: instead of r
      - **C#:** Uses **NetArchTest**, the industry-standard architecture testing library for .NET
      - **Java:** Uses **ArchUnit**, the industry-standard architecture testing library for Java
      - **Python:** Uses a **custom Fitness Function** engine that parses source files into an AST and evaluates them against the same architectural rules
-     - **JavaScript:** Uses a **custom Fitness Function** engine that reads source files and evaluates them against the same architectural rules
+     - **JavaScript and TypeScript:** Use a **custom Fitness Function** engine that reads source files and evaluates them against the same architectural rules
 
 2. **Listing 13.2: GitHub Actions Delivery Pipeline (Section 13.5):**
    - **The Conveyor Belt of Truth:** The declarative YAML blueprint that turns code into a verified, immutable artifact.
@@ -55,6 +55,18 @@ These examples demonstrate the **Architecture Governance** concept: instead of r
   ```bash
   npm start
   ```
+
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The fitness function scans TypeScript source files for forbidden dependencies and checks controller names and locations.
 
 ### 4. Python
 - **Prerequisites:** Python 3.12+.

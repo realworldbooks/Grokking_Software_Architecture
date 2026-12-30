@@ -1,0 +1,21 @@
+{
+  "name": "chapter07-event-driven-architecture-ts",
+  "version": "1.0.0",
+  "description": "Event-Driven Architecture Demo using RxJS",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/menu.js"
+  },
+  "dependencies": {
+    "rxjs": "^7.8.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

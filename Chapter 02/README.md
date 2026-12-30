@@ -39,6 +39,18 @@ npm start
 ``` 
 Note: Uses dynamic require() to load modules at runtime.
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+Compare the two report generators to see how the `DatabaseConnection` interface lets a test substitute a fake database.
+
 4. Python
 - Prerequisites: Python 3.10+.
 - Navigate to Chapter02/Python/

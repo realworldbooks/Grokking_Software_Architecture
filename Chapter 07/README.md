@@ -20,14 +20,14 @@ Demonstrates the event-driven architectural style using an in-memory broker:
 
 ## Language Mappings
 
-| Concept | Java | C# | Python | Node.js |
-|---------|------|-----|--------|---------|
-| Event Contract | `Event` interface | `IEvent` interface | `Event` base class | JS class |
-| Publisher Port | `EventPublisher` | `IEventPublisher` interface | `EventPublisher` | JS class |
-| Broker | `InMemoryBroker` | `InMemoryBroker` | `InMemoryBroker` | RxJS `Subject` |
-| Controller | `OrderController` | `OrderController` | `OrderRouter` | JS class |
-| Consumer | `Consumer` | `IConsumer` | `Consumer` | RxJS `Subscription` |
-| Example Runner | `Demo.java` | `Demo.cs` | `demo.py` | `demo.js` |
+| Concept | Java | C# | Python | Node.js | TypeScript |
+|---------|------|-----|--------|---------| --------- |
+| Event Contract | `Event` interface | `IEvent` interface | `Event` base class | JS class | `Event` base class |
+| Publisher Port | `EventPublisher` | `IEventPublisher` interface | `EventPublisher` | JS class | `EventPublisher` interface |
+| Broker | `InMemoryBroker` | `InMemoryBroker` | `InMemoryBroker` | RxJS `Subject` | RxJS `Subject` |
+| Controller | `OrderController` | `OrderController` | `OrderRouter` | JS class | `OrderController` |
+| Consumer | `Consumer` | `IConsumer` | `Consumer` | RxJS `Subscription` | `Consumer` interface |
+| Example Runner | `Demo.java` | `Demo.cs` | `demo.py` | `demo.js` | `demo.ts` |
 
 ## How to Run
 
@@ -43,6 +43,18 @@ cd JS
 npm install   # first time only (installs RxJS)
 npm start
 ```
+
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The publisher and consumer contracts use TypeScript interfaces. The in-memory broker uses an RxJS `Subject` to deliver the event.
 
 ### C#
 ```bash
@@ -105,6 +117,13 @@ Chapter 07/
 │   ├── package.json
 │   └── section_7_4_event_code/
 │       └── demo.js
+├── TS/
+│   ├── menu.ts
+│   ├── examples.json
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── section_7_4_event_code/
+│       └── demo.ts
 └── Python/
     ├── menu.py
     ├── examples.json

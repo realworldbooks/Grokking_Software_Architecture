@@ -1,0 +1,12 @@
+{
+  "1": {
+    "name": "Section 10.3 - Resilience Decorators - Fragile",
+    "path": "section_10_3_resilience_decorators/fragile/demo.js",
+    "isServer": false
+  },
+  "2": {
+    "name": "Section 10.3 - Resilience Decorators - Resilient",
+    "path": "section_10_3_resilience_decorators/resilient/demo.js",
+    "isServer": false
+  }
+}

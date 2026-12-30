@@ -52,6 +52,6 @@ export class Demo {
     console.log("This guarantees telemetry compliance on every build.\n");
 
     console.log("=== Demo Complete ===");
-    console.log("Run 'node --test section_14_6_instrumentation_logging/tests/' to execute the test suite.");
+    console.log("Run 'npm test' from the JS directory to execute the test suite.");
   }
 }

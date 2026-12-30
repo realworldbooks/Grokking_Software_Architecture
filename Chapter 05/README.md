@@ -56,6 +56,18 @@ npm start
 Note: This implementation uses Vanilla JSDoc for documentation and standard CommonJS modules.
 ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The price adapters call CoinGecko and use the demonstration fallback when the service is unavailable.
+
 4. Python
     - Prerequisites: Python 3.10+.
     - Navigate to the Chapter05/Python/ directory.

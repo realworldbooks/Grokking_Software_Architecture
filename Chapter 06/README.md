@@ -48,6 +48,18 @@ npm install
 npm start
 ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The pricing API serves Swagger UI at `http://localhost:3000/api-docs`. The `test.http` file contains sample requests.
+
 4. **Python**
   - Prerequisites: Python 3.10+.
   - Navigate to the Chapter06/Python/ directory.

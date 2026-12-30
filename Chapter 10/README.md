@@ -51,6 +51,18 @@ Chapter 10 focuses on the "Cloud Reality"—a fundamentally hostile, distributed
   npm start
   ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The resilient checkout writes deferred payments to `.node-persist/` inside `TS/`. The queue survives across runs.
+
 ### 4. Python
 - **Prerequisites:** Python 3.12+.
 - **Tools Used:** To demonstrate these resilience concepts safely without needing a complex cluster of external servers, the Python implementation utilizes specific architectural libraries:

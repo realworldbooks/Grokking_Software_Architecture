@@ -12,7 +12,8 @@ class Demo {
         
         try {
             process.stdout.write("Calculating live value of 2 BTC... ");
-            const value = await manager.calculateTotalValue(2.0);
+            manager.addBitcoin(2.0);
+            const value = await manager.calculateTotalValue();
             console.log(`Portfolio Value: $${value}`);
         } catch(error) {
             console.log(`\nFailed. Do you have internet? ${error.message}`);

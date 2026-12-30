@@ -47,6 +47,19 @@ npm install
 npm start
 (Alternatively, run node menu.js directly).
 ```
+
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The two HTTP examples use port 5000. Open `/swagger/` while a server is running and press Enter in the menu to stop it.
+
 ### 4. Python
 - **Prerequisites:** Python 3.10+ (3.12 recommended).
 - Navigate to the Chapter04/Python/ directory.

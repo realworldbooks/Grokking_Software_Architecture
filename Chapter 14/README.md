@@ -18,12 +18,12 @@ Demonstrates Listings 14.1–14.5:
 
 ## Language Mappings
 
-| Concept | Java | C# | Python | Node.js |
-|---------|------|-----|--------|---------|
-| MDC / Thread-Local | `org.slf4j.MDC` | `AsyncLocal<T>` | `contextvars.ContextVar` | `AsyncLocalStorage` |
-| Mocking Framework | Mockito | Moq | `unittest.mock` | `node:test` + manual proxy |
-| Test Framework | JUnit 5 | xUnit | `unittest` | `node:test` |
-| Logging | SLF4J + Logback | Console | `logging` + `OrderIdFormatter` | `console` |
+| Concept | Java | C# | Python | Node.js | TypeScript |
+|---------|------|-----|--------|---------| --------- |
+| MDC / Thread-Local | `org.slf4j.MDC` | `AsyncLocal<T>` | `contextvars.ContextVar` | `AsyncLocalStorage` | `AsyncLocalStorage` |
+| Mocking Framework | Mockito | Moq | `unittest.mock` | `node:test` + manual proxy | Typed `PaymentPort` mock |
+| Test Framework | JUnit 5 | xUnit | `unittest` | `node:test` | `node:test` |
+| Logging | SLF4J + Logback | Console | `logging` + `OrderIdFormatter` | `console` | `console` |
 
 ## How to Run
 
@@ -42,6 +42,19 @@ npm start
 # Run tests:
 npm test
 ```
+
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+npm test
+```
+
+`npm test` builds the chapter and runs the stub, mock, and telemetry checks with Node’s test runner.
 
 ### C#
 ```bash
@@ -113,6 +126,22 @@ Chapter 14/
 │           ├── orderLambdaStubTests.js
 │           ├── orderMockTests.js
 │           └── orderTelemetryQualityGateTests.js
+├── TS/
+│   ├── menu.ts
+│   ├── examples.json
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── section_14_6_instrumentation_logging/
+│       ├── demo.ts
+│       ├── ports/
+│       │   ├── paymentPort.ts
+│       │   └── happyPathPaymentPort.ts
+│       ├── services/
+│       │   └── orderService.ts
+│       └── tests/
+│           ├── orderLambdaStubTests.ts
+│           ├── orderMockTests.ts
+│           └── orderTelemetryQualityGateTests.ts
 └── Python/
     ├── menu.py
     ├── examples.json

@@ -18,7 +18,7 @@ Chapter 11 focuses on removing the human and the hardcoded string from the equat
    - **Full Audit Trail:** All secret access is logged in CloudTrail for compliance and security monitoring.
 
 3. **Hexagonal Architecture (Ports & Adapters):**
-   - **Domain Port:** The application layer defines an abstract interface (`ISecretsProvider` in C#, `SecretsProvider` in Java, `ISecretsProvider` in Python, `SecretsPort` in JS) for retrieving secrets—it doesn't care *which* secrets manager is used.
+   - **Domain Port:** The application layer defines an abstract interface (`ISecretsProvider` in C#, `SecretsProvider` in Java, `ISecretsProvider` in Python, `SecretsPort` in JS and TypeScript) for retrieving secrets—it doesn't care *which* secrets manager is used.
    - **Infrastructure Adapter:** The implementation layer knows *how* to talk to AWS Secrets Manager, HashiCorp Vault, or any other provider.
    - **Dependency Injection:** The application service receives its secrets provider via constructor injection, allowing providers to be swapped without changing business logic.
 
@@ -47,7 +47,7 @@ Chapter 11 focuses on removing the human and the hardcoded string from the equat
   ```
 
 ### 3. Node.js (JavaScript)
-- **Prerequisites:** Node.js (v18+) and npm.
+- **Prerequisites:** Node.js (v20+) and npm.
 - **Tools Used:**
   - **@aws-sdk/client-secrets-manager:** The official AWS SDK for JavaScript (v3), used to retrieve secrets at runtime via IAM role.
 - Navigate to the `Chapter11/JS/` directory.
@@ -56,6 +56,18 @@ Chapter 11 focuses on removing the human and the hardcoded string from the equat
   npm install
   npm start
   ```
+
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The `SecretsPort` interface isolates the application from the secret store. The demo uses an in-memory store and needs no AWS credentials.
 
 ### 4. Python
 - **Prerequisites:** Python 3.12+.

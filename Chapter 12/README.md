@@ -51,6 +51,18 @@ These examples demonstrate the **Network Tax** in action: the Latency Tax, the R
   npm start
   ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The menu runs the monolith, aggregator, and retry examples with simulated delays and failures.
+
 ### 4. Python
 - **Prerequisites:** Python 3.12+.
 - **Tools Used:** No external dependencies. All examples use only the Python standard library (`asyncio`, `dataclasses`, `time`, `random`).

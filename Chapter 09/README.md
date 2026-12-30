@@ -51,6 +51,18 @@ npm install
 npm start
 ```
 
+### TypeScript (Node.js)
+
+From the chapter directory, use Node.js 22.13+ and npm. `npm start` compiles the examples with strict type checking and opens the menu.
+
+```bash
+cd TS
+npm ci
+npm start
+```
+
+The storage port uses RxJS observables. Both local and simulated cloud providers satisfy the same `StorageProvider` interface.
+
 ### 4. Python
 - **Prerequisites:** Python 3.12. (Note: Python 3.13 introduces typing changes that may break older versions of SQLAlchemy).
 - **Tools Used:** 
