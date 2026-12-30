@@ -1,5 +1,3 @@
-using System;
-using System.IO;
 using System.Reactive.Linq;
 
 namespace Chapter09.ServerlessFunctions.Infrastructure.Azure;

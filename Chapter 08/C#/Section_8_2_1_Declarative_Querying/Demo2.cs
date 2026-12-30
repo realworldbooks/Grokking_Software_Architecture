@@ -1,6 +1,4 @@
 // Section2_DeclarativeQuerying/Demo2.cs
-using System;
-using System.Linq;
 using Microsoft.EntityFrameworkCore;
 
 namespace Chapter08.DeclarativeQuerying

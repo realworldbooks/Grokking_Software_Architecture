@@ -1,4 +1,3 @@
-using System;
 using System.Reactive.Linq;
 using Chapter09.ServerlessFunctions.Infrastructure.Web;
 

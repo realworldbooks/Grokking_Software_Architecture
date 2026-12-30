@@ -1,5 +1,3 @@
-using System;
-using System.IO;
 using Chapter09.ServerlessFunctions.Infrastructure.Azure;
 
 namespace Chapter09.ServerlessFunctions.Handlers;

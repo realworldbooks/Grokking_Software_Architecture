@@ -1,6 +1,4 @@
 // Infrastructure/VectorRecord.cs
-using System;
-
 namespace Chapter08.DatabaseCode.Infrastructure
 {
     public class VectorRecord

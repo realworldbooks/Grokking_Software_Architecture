@@ -1,6 +1,4 @@
 // Infrastructure/NoSqlDocument.cs
-using System.Collections.Generic;
-
 namespace Chapter08.DatabaseCode.Infrastructure
 {
     public class NoSqlDocument

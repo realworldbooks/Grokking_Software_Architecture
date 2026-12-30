@@ -1,5 +1,3 @@
-using System;
-
 namespace Chapter09.ServerlessFunctions.Infrastructure.Azure;
 
 /**

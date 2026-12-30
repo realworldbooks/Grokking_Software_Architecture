@@ -1,8 +1,5 @@
 using LiteDB;
-using System;
-using System.Threading.Tasks;
 using Chapter10.Resilient.Core.Ports;
-using Chapter10.Resilient.Core.Domain;
 
 namespace Chapter10.Resilient.Infrastructure.Adapters
 {

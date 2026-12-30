@@ -1,7 +1,5 @@
-using System;
 using System.Reactive.Linq;
 using Amazon.Lambda.APIGatewayEvents;
-using Amazon.Lambda.S3Events;
 using Chapter09.ServerlessFunctions.Infrastructure.Aws;
 
 namespace Chapter09.ServerlessFunctions.Handlers;

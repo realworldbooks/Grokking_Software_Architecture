@@ -1,5 +1,3 @@
-using System;
-using System.Linq;
 using NetArchTest.Rules;
 using ShopZilla.OrderService.Domain;
 using ShopZilla.OrderService.Presentation;

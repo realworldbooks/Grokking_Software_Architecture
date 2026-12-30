@@ -1,7 +1,4 @@
 // Infrastructure/NoSqlSimulator.cs
-using System.Collections.Generic;
-using System.Linq;
-
 namespace Chapter08.DatabaseCode.Infrastructure
 {
     /// <summary>

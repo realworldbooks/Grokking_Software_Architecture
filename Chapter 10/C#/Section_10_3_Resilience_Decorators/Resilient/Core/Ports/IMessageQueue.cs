@@ -1,5 +1,3 @@
-using System.Threading.Tasks;
-
 namespace Chapter10.Resilient.Core.Ports
 {
     /// <summary>

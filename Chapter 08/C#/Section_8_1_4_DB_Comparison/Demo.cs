@@ -1,7 +1,4 @@
 // Demo.cs
-using System;
-using System.Collections.Generic;
-using System.Linq;
 using Chapter08.DatabaseCode.Infrastructure;
 using Chapter08.DatabaseCode.Services;
 

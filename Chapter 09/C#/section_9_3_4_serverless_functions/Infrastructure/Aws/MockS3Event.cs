@@ -1,5 +1,3 @@
-using System;
-using System.Collections.Generic;
 using System.Reactive.Linq;
 
 namespace Chapter09.ServerlessFunctions.Infrastructure.Aws;

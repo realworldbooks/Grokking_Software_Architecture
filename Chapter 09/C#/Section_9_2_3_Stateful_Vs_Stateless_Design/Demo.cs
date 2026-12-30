@@ -1,5 +1,3 @@
-using System;
-using System.IO;
 using Chapter09.StatefulVsStateless.Services;
 using Chapter09.StatefulVsStateless.Infrastructure;
 
