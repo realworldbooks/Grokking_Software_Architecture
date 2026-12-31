@@ -41,7 +41,7 @@ export class Demo {
     console.log(subSeparator);
     console.log("DURABILITY: Failure data is secured to disk (SQLite), not lost in RAM.");
     console.log("ZERO-TRUST: No external accounts or servers needed for the lab.");
-    console.log("PURITY: The business logic is 100% library-agnostic.");
+    console.log("BOUNDARIES: The checkout logic uses RxJS and depends on ports for payment and queue operations.");
     console.log("\nREALITY CHECK: A Clarity Engineer ensures the Core survives.");
     console.log(`${separator}\n`);
   }

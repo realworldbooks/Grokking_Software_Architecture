@@ -15,7 +15,7 @@ These examples demonstrate that databases are not just passive buckets for data.
 
 3. **Declarative Querying (ORMs):**
    - **Imperative / Raw SQL:** Writing hardcoded strings that dictate exactly *how* the database should fetch data (prone to typos and runtime crashes).
-   - **Declarative / ORMs:** Defining *what* data you want using native, strongly-typed code (LINQ, Prisma, SQLAlchemy, Hibernate) and letting the framework translate it safely.
+   - **Declarative / ORMs:** Defining *what* data you want using query APIs and letting the ORM translate the query. Which mistakes can be caught before runtime depends on the language and the query API.
 
 ## How to Run the Examples
 
@@ -98,4 +98,4 @@ The scenarios are split into isolated sections but run from a single Master Menu
 | **8.1.4** | **Handling Human Intent** | **Literal Search:** SQL and NoSQL databases fail if the user misspells a word (e.g., "Lasnga"). | **Vector Search:** Embeddings convert words to math, matching on intent rather than spelling. |
 | **8.1.4** | **Business Agility (Schema)** | **Schema-on-Write (SQL):** Adding a new unexpected property (like "allergens") causes a fatal database crash. | **Schema-on-Read (NoSQL):** Document DBs dynamically absorb new JSON shapes without locking the database. |
 | **8.1.4** | **Complex Query Capabilities** | **Vector Blind Spots:** AI can find "Comfort Food", but it cannot do math, grouping, or hard filtering. | **Hybrid Search:** The Vector DB finds the semantic matches, which are then passed to the NoSQL DB for hard logic filtering. |
-| **8.2.1** | **Type Safety & Maintainability** | **Imperative (Raw SQL):** Hardcoded SQL strings bypass the compiler. Typos cause production runtime crashes. | **Declarative (ORM):** Queries are built using native, type-safe objects. Typos are caught immediately in the IDE. |
+| **8.2.1** | **Type Safety & Maintainability** | **Imperative (Raw SQL):** Hardcoded SQL strings bypass the compiler. Typos cause production runtime crashes. | **Declarative (ORM):** Queries use model properties or a query API. Typed queries can catch some model-field typos before runtime. |

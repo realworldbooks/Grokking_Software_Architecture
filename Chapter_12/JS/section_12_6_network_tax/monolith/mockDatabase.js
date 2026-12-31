@@ -22,7 +22,7 @@ export class MockBlogDatabase {
     };
   }
 
-  getBlogDetails(blogId, simulateMs = 5) {
+  getBlogDetails(blogId) {
     if (!this.isAvailable) throw new DatabaseException("Database unavailable.");
     const record = this._posts[blogId];
         if (!record) return null;

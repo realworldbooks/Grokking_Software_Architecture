@@ -17,7 +17,7 @@ export class MonolithBlogEndpoint {
 
   getBlogDetails(blogId: number) {
     try {
-      const details = this._db.getBlogDetails(blogId, 5);
+      const details = this._db.getBlogDetails(blogId);
       if (!details) throw new NotFoundException(blogId);
       return details;
     } catch (ex) {

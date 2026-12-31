@@ -45,7 +45,7 @@ export class MockBlogDatabase {
     };
   }
 
-  getBlogDetails(blogId: number, simulateMs = 5) {
+  getBlogDetails(blogId: number) {
     if (!this.isAvailable) throw new DatabaseException("Database unavailable.");
     const record = this._posts[blogId];
     if (!record) return null;

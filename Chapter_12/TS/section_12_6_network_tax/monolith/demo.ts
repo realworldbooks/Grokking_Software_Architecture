@@ -12,16 +12,16 @@ export class Demo {
 
     console.log("--- SCENARIO 1: Fetch Blog Details (Happy Path) ---");
     console.log("  [ORM] Posts.Include(Author).Include(Comments).FirstOrDefault(id=1)");
-    console.log("  [SQL] ONE query. ONE round trip. ZERO network latency\n");
+    console.log("  [SQL] One simulated database query. No inter-service HTTP\n");
 
     const start = performance.now();
     try {
       const post = endpoint.getBlogDetails(1);
-      const elapsed = ((performance.now() - start) / 1000).toFixed(1);
+      const elapsed = (performance.now() - start).toFixed(1);
       console.log("  [Result] Blog Post     : #" + post.id + " " + post.title);
       console.log("  [Result] Author        : " + post.author.name);
       console.log("  [Result] Comments      : " + post.comments.length);
-      console.log("  [Latency] " + elapsed + " ms (5 ms single query)\n");
+      console.log("  [Latency] " + elapsed + " ms (in-memory lookup)\n");
     } catch (ex) {
       console.log("  [Result] FAILED: " + (ex instanceof Error ? ex.message : String(ex)) + "\n");
     }
@@ -42,7 +42,7 @@ export class Demo {
     console.log("ARCHITECTURAL VERDICT: THE MONOLITH WINS THE SIMPLICITY CONTEST");
     console.log("-".repeat(72));
     console.log("ADVANTAGE #1: ONE QUERY");
-    console.log("  - A single SQL JOIN returns the post, author, and comments together.");
+    console.log("  - The mock combines the rows in memory to represent a single SQL join.");
     console.log("  - Zero network calls between services. Zero serialization overhead.");
     console.log("  - Execution time: ~5 ms.");
     console.log("\nADVANTAGE #2: PREDICTABLE FAILURE");

@@ -48,7 +48,7 @@ class Demo2:
 
                 print(f"  [Result] Found: [{', '.join(found_raw)}]")
                 print("  [Lesson] The burden is on you. If you mistyped 'is_active' as 'isActive' inside that string,")
-                print("           your code would compile perfectly, but crash in production.\n")
+                print("           the database would reject the query at runtime.\n")
 
 
                 # --- THE MODERN WAY (DECLARATIVE) ---
@@ -60,12 +60,12 @@ class Demo2:
 
                 found_orm = []
                 for u in users:
-                    # We access data using strongly-typed object properties
+                    # Read the result through mapped model attributes.
                     found_orm.append(f"{u.first_name} {u.last_name}")
 
                 print(f"  [Result] Found: [{', '.join(found_orm)}]")
                 print("  [Lesson] The ORM translates your Python code into SQL safely behind the scenes.")
-                print("           If you rename 'User.age' to 'User.years_old', your IDE will instantly flag the error.")
+                print("           A renamed model attribute can still cause a runtime error in Python.")
 
         finally:
             engine.dispose()

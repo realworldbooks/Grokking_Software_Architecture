@@ -13,10 +13,10 @@ import { OrderStatus } from '../domain/orderStatus.js';
  * ARCHITECTURAL CRITIQUE:
  * 1. REACTIVE FALLBACK: Using the RxJS 'catchError' operator, the 
  * orchestrator pivots instantly to the Message Queue Port when the 
- * primary synchronous gateway fails.
+ * payment stream reports an error.
  * * 2. IDEMPOTENCY MANAGEMENT: The key is generated here in the Core. 
  * If the transaction is enqueued and processed later by a worker, 
- * the same key is used to ensure the customer isn't double-charged.
+ * reuse the same key so a gateway that supports idempotency can deduplicate the charge.
  * * 3. PORT-ADAPTER PURITY: The orchestrator depends only on the 
  * 'PaymentGateway' and 'MessageQueue' ports. It has no idea if the 
  * infrastructure uses FlakyPayments, Stripe, SQLite, or RabbitMQ.

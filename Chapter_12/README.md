@@ -8,16 +8,16 @@ These examples demonstrate the **Network Tax** in action: the Latency Tax, the R
 
 1. **The Monolith Approach (Listing 12.1):**
    - **One Database, One Query:** All data lives in a single database. A single SQL JOIN returns the post, author, and comments together.
-   - **Zero Network Latency:** There are no HTTP calls between services. Execution time: ~5 ms.
+   - **Zero Network Latency:** The example makes no inter-service HTTP calls. The monolith uses an in-memory fixture. C#, Java, and Python simulate a 5 ms query delay.
    - **Predictable Failure:** If the database is down, the whole query fails together. No partial state, no half-rendered page.
 
 2. **The Microservice Aggregator (Listing 12.2):**
-   - **TAX 1 - The Latency Tax:** You must fire off three separate HTTP network calls across the wire.
-   - **TAX 2 - The Reliability Tax:** You must wait for the network, which might drop packets or time out. This forces async/await and `Task.WhenAll`.
+   - **TAX 1 - The Latency Tax:** The example uses three concurrent mock calls with 30 ms of simulated delay each.
+   - **TAX 2 - The Reliability Tax:** You must wait for the network, which might drop packets or time out. The aggregator waits for the concurrent calls using each language's async primitives.
    - **TAX 3 - Handling Partial Failures:** If the comments service crashes but the post service succeeds, you must manually write fallback logic to serve the page without comments.
 
 3. **The Retry Storm (Listing 12.3):**
-   - **The Bullwhip Effect in Code:** A minor 2-second database delay causes naive retry loops to multiply traffic, accidentally launching a DDoS against your own database.
+   - **The Bullwhip Effect in Code:** A simulated downstream delay causes immediate retries to multiply traffic. The demo uses shorter delays than the book listing.
    - **The Shock Absorbers (from Chapter 10):**
      - **Circuit Breaker:** Instantly break out of the retry loop and "fail fast" when a downstream service is struggling.
      - **Exponential Backoff:** Wait progressively longer between retries, giving the overwhelmed system "breathing room" to recover.
@@ -96,6 +96,6 @@ All languages share a unified folder structure. The scenarios are split into the
 ## Feature Comparison Map
 | Section | Architectural Goal | The Problem (Before) | The Solution (After) |
 | :--- | :--- | :--- | :--- |
-| **12.6.1** | **Simplicity** | **The Monolith:** One database, one query, zero network latency. Execution time: ~5 ms. | **The Microservice:** 3 separate HTTP calls across the wire. Each call adds serialization, deserialization, and network overhead. |
+| **12.6.1** | **Simplicity** | **The Monolith:** One simulated database query with no inter-service HTTP. | **The Microservice:** Three simulated HTTP calls model the cost of crossing service boundaries. |
 | **12.6.2** | **Reliability** | **Predictable Failure:** If the database is down, the whole query fails together. No partial state. | **Partial Failures:** You must manually write fallback logic for when one service crashes but the others survive. |
 | **12.7.3** | **Resilience** | **The Retry Storm:** A naive retry loop with no backoff amplifies latency into a self-inflicted DDoS. | **The Shock Absorbers:** Circuit Breaker + Exponential Backoff + Jitter dampen the Bullwhip Effect. |

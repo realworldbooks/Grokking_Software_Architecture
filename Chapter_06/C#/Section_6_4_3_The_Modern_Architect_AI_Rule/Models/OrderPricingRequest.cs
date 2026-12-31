@@ -27,7 +27,7 @@ namespace Chapter06.AiApiExample.Models
 
         /// <summary>
         /// The destination zip code. 
-        /// AI INSTRUCTION: Must be exactly 5 digits. If the user provided a 9-digit zip, strip the last 4.
+        /// AI INSTRUCTION: Send exactly five digits. For ZIP+4, send only the first five digits and preserve leading zeroes.
         /// </summary>
         /// <example>12211</example>
         public string ZipCode { get; set; }

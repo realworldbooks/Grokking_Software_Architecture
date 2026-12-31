@@ -18,7 +18,7 @@ export class Demo {
     const gateway = new AggregatorGateway(postClient, authorClient, commentClient);
 
     console.log("--- SCENARIO 1: Fetch Blog Details (Happy Path) ---");
-    console.log("  [Gateway] Firing 3 HTTP calls CONCURRENTLY across the wire:");
+    console.log("  [Gateway] Simulating 3 concurrent HTTP calls:");
     console.log("    GET http://post-service/api/posts/1");
     console.log("    GET http://author-service/api/authors/1");
     console.log("    GET http://comment-service/api/comments/1\n");
@@ -26,11 +26,11 @@ export class Demo {
     const start = performance.now();
     try {
       const result = await gateway.getBlogDetailsAsync(1);
-      const elapsed = ((performance.now() - start) / 1000).toFixed(1);
+      const elapsed = (performance.now() - start).toFixed(1);
       console.log("  [Result] Blog Post     : #" + result.post.id + " " + result.post.title);
       console.log("  [Result] Author        : " + result.author.name);
       console.log("  [Result] Comments      : " + result.comments.length);
-      console.log("  [Latency] " + elapsed + " ms (3 x 30ms network calls)\n");
+      console.log("  [Latency] " + elapsed + " ms (3 concurrent calls, 30 ms simulated delay each)\n");
     } catch (ex) {
       console.log("  [Result] FAILED: " + (ex instanceof Error ? ex.message : String(ex)) + "\n");
     }

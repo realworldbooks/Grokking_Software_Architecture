@@ -47,7 +47,7 @@ export class Demo2 {
             const foundRaw = rawUsers.map(u => `${u.first_name} ${u.last_name}`).join(", ");
             console.log(`  [Result] Found: [${foundRaw}]`);
             console.log("  [Lesson] The burden is on you. If you mistyped 'is_active' as 'active' inside that string,");
-            console.log("           your code would compile perfectly, but crash in production.\n");
+            console.log("           the database would reject the query at runtime.\n");
 
             // --- THE MODERN WAY (DECLARATIVE) ---
             console.log("--- 2. The Modern Way (Declarative / ORM) ---");
@@ -67,8 +67,8 @@ export class Demo2 {
             const foundOrm = ormUsers.map(u => `${u.firstName} ${u.lastName}`).join(", ");
             console.log(`  [Result] Found: [${foundOrm}]`);
             console.log("  [Lesson] The ORM translates your JS object into SQL safely behind the scenes.");
-            console.log("           If you rename 'age' to 'yearsOld' in your schema, this code");
-            console.log("           will instantly throw a compilation error, saving you from a crash.");
+            console.log("           After a schema rename and Prisma Client regeneration,");
+            console.log("           Prisma rejects the old field when JavaScript runs the query.");
         } finally {
           await prisma.$disconnect();
           rmSync(workspace, { recursive: true, force: true });

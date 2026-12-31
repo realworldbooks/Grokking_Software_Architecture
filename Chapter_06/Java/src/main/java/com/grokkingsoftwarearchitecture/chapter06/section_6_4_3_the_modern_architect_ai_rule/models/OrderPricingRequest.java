@@ -30,7 +30,7 @@ public class OrderPricingRequest {
 
     /**
      * The destination zip code. 
-     * AI INSTRUCTION: Must be exactly 5 digits. If the user provided a 9-digit zip, strip the last 4.
+     * AI INSTRUCTION: Send exactly five digits. For ZIP+4, send only the first five digits and preserve leading zeroes.
      * * Example: 12211
      */
     @Schema(description = "The destination zip code.", example = "12211")
