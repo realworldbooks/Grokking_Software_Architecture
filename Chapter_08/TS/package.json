@@ -1,0 +1,25 @@
+{
+  "name": "chapter08-database-comparison-ts",
+  "version": "1.0.0",
+  "description": "Companion code for Chapter 8: SQL vs. NoSQL vs. Vector",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/menu.js",
+    "db:setup": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.12.0",
+    "better-sqlite3": "^11.0.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.12.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0",
+    "@types/better-sqlite3": "^7.6.9"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

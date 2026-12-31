@@ -1,0 +1,12 @@
+{
+  "name": "chapter13",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node menu.js",
+    "check": "node section_13_3_2_architecture_governance/demo.js"
+  },
+  "dependencies": {
+    "acorn": "8.15.0"
+  }
+}

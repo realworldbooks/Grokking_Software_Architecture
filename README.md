@@ -54,7 +54,7 @@ Because each chapter introduces different concepts (from simple console apps to 
 
 ### **To get started:**
 
-1. Navigate to the Chapter you are currently reading (e.g., Chapter 04/).
+1. Navigate to the Chapter you are currently reading (e.g., Chapter_04/).
 
 2. Open the README.md located in the root of that chapter's folder.
 
@@ -80,7 +80,7 @@ To run the code in this repository, you will need the standard runtime environme
 Open the chapter's `TS/` directory. For example, from the repository root, run
 
 ```bash
-cd "Chapter 02/TS"
+cd Chapter_02/TS
 npm ci
 npm start
 ```

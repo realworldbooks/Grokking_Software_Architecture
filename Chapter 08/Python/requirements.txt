@@ -1,2 +1,0 @@
-# requirements.txt
-sqlalchemy==2.0.35
